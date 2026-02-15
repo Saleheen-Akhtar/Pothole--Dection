@@ -2,24 +2,25 @@ from ultralytics import YOLO
 import os
 
 def train():
-    # Load a model
-    model = YOLO('yolov8n.pt')  # load a pretrained model (recommended for training)
+    # Load pretrained YOLOv8 nano
+    model = YOLO('yolov8n.pt')
 
     # Train the model
     results = model.train(
-        data='ai-model/dataset/data.yaml',
-        epochs=5,
+        data='dataset/data.yaml',  # ✅ FIXED PATH
+        epochs=10,
         imgsz=320,
         batch=4,
-        project='ai-model/runs',
+        project='runs',           # optional improvement
         name='pothole_v8_nano',
         exist_ok=True,
-        device='cpu', # Force CPU
-        workers=1 # Avoid multiprocessing issues in some environments
+        device='cpu',
+        workers=1
     )
 
     print("Training complete.")
-    print(f"Best model saved at: {results.best}")
+    print("Best model saved at: runs/detect/pothole_v8_nano/weights/best.pt")
+
 
 if __name__ == '__main__':
     train()

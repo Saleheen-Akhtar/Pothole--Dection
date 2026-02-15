@@ -1,12 +1,57 @@
-ai-model/dataset/train/images/*
-ai-model/dataset/train/labels/*
-ai-model/dataset/valid/images/*
-ai-model/dataset/valid/labels/*
-!ai-model/dataset/**/.gitkeep
+# ========================
+# DATASET (ignore completely)
+# ========================
+ai-model/dataset/
+
+# ========================
+# YOLO training outputs
+# ========================
+ai-model/runs/
+runs/
+
+# ========================
+# Model weights
+# ========================
 *.pt
-__pycache__
-temp_dataset
-node_modules
-backend/venv
+
+# ========================
+# Database
+# ========================
+*.db
+
+# ========================
+# Processed & uploaded files
+# ========================
+backend/processed/
+backend/uploads/
+
+# ========================
+# Virtual environments
+# ========================
+.venv/
+venv/
+backend/venv/
+
+# ========================
+# Python cache
+# ========================
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ========================
+# Frontend
+# ========================
+frontend/node_modules/
 .next
-ai-model/dataset/**
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db

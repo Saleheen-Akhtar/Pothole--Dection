@@ -51,14 +51,14 @@ roadguard-ai/
 ```bash
 cd backend
 python3 -m venv venv
-source venv/bin/activate
+.\.venv\Scripts\Activate.ps1
 pip install fastapi uvicorn sqlalchemy ultralytics opencv-python-headless python-multipart pandas reportlab
 ```
 
 Run the backend server:
 
 ```bash
-uvicorn main:app --reload --port 8000
+uvicorn backend.main:app --reload --port 8000
 ```
 
 ### 2. Frontend Setup

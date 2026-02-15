@@ -124,7 +124,7 @@ export default function UploadZone() {
         {loading ? (
           <div className="flex-1 flex flex-col items-center justify-center space-y-4">
             <div className="w-full max-w-xs space-y-2">
-              <div className="h-2bg-gray-700 rounded overflow-hidden">
+              <div className="h-2 bg-gray-700 rounded overflow-hidden">
                 <motion.div
                   className="h-full bg-blue-500"
                   initial={{ width: "0%" }}

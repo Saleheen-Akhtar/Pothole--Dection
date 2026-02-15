@@ -1,7 +1,11 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from .database.database import engine, Base
-from .routes import api, export
+try:
+    from .database.database import engine, Base
+    from .routes import api, export
+except ImportError:
+    from database.database import engine, Base
+    from routes import api, export
 
 # Create DB tables
 Base.metadata.create_all(bind=engine)
